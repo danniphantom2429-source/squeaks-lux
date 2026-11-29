@@ -1,0 +1,21 @@
+{
+  "nombre": "Papelería NV",
+  "whatsapp": "525510164690",
+  "telefono": "55 1016 4690",
+  "horario": "",
+  "pagos": "",
+  "servicios": "Impresiones, copias y artículos de papelería.",
+  "actualizado": null,
+  "mxnPorCaraImpresa": {
+    "Carta": {
+      "Blanco y negro": null,
+      "A color": null
+    },
+    "Oficio": {
+      "Blanco y negro": null,
+      "A color": null
+    }
+  },
+  "vigenciaDias": 90,
+  "listasEscolares": []
+}

@@ -1,0 +1,44 @@
+:root{--paper:#f7f4ec;--red:#9a3222;--line:#c9c1b4;--black:#25221d}
+body{background:var(--paper);color:var(--black)}
+header,main,body>footer{max-width:1180px}
+header{padding-block:16px;border-bottom:1px solid var(--black)}
+header nav a{text-decoration:none;font-weight:600}header nav a:hover{text-decoration:underline}
+main{padding-top:22px}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:4%;padding:0;background:none;color:var(--black);border:0;border-radius:0;overflow:visible}
+.hero:after{display:none}
+.cover-copy{padding:clamp(16px,3vw,42px) 0}
+.hero small,.kicker,.intro small{font:700 12px/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em;color:var(--red)}
+.hero h1{font:normal clamp(48px,6vw,88px)/.95 Georgia,serif;letter-spacing:-.065em;max-width:none;margin:18px 0}
+.hero h1 i{color:var(--red);font-weight:normal}
+.cover-copy p{max-width:38ch;margin:0 0 19px}
+.hero .cover-action,#wa,.primary,.upload{display:inline-block;padding:12px 18px;border-radius:2px;background:var(--black);color:white!important;text-decoration:none;font-weight:700}
+.hero figure{margin:0;align-self:stretch;display:flex;flex-direction:column;min-height:0;border:1px solid var(--line);padding:8px;background:#fffdfa}
+.hero figure img{display:block;width:100%;flex:1;height:0;min-height:185px;object-fit:cover;object-position:center 40%}
+.hero figcaption{display:flex;justify-content:space-between;padding:7px 2px 0;font:13px/1.4 ui-monospace,monospace}
+.serviceNav{border-block:1px solid var(--black);gap:0;align-items:stretch;margin-top:28px;scroll-margin-top:15px}
+.serviceNav button,.serviceNav a{display:flex;align-items:center;justify-content:center;line-height:1.25;font-size:16px;font-weight:650;padding:14px 18px;text-decoration:none}
+.serviceNav button[aria-pressed=true]{background:var(--black);color:white;border-color:var(--black)}
+.serviceNav a{margin-left:auto;color:var(--red)}
+.grid{grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr);align-items:start}
+section,aside,.tools,.work{border-radius:2px;padding:clamp(17px,2.5vw,32px)}
+h2{letter-spacing:-.035em;font-size:clamp(24px,3vw,32px)}
+.ticket{background:#efe8d9;border-top:4px solid var(--red)}
+.ticket h2{margin:9px 0 4px}.ticket-note{margin:0 0 16px;color:#534d43}
+.bubble{border:0;border-block:1px dashed #a79b87;border-radius:0;background:transparent;padding:17px 0;white-space:pre-line;overflow-wrap:anywhere}
+.ticket-tools,.proof-nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ticket-tools button,.proof-nav button{background:transparent;color:var(--black);font-size:14px;border:1px solid #928570}
+.attach{display:block;margin-top:12px}
+input,select,button,textarea{border-radius:3px}input,select{min-width:0}
+:focus-visible{outline:3px solid #1659ac;outline-offset:3px}
+.business{background:transparent;border:0;border-top:1px solid var(--black);padding-inline:0}
+.business dl:empty{display:none}
+#printPanel details{background:#f5f3ed;padding:12px 14px;border-left:3px solid var(--red)}
+#printPanel details[open] summary{margin-bottom:12px}
+#proof{margin-top:12px;text-align:center}
+#proofPage{display:block;max-width:100%;max-height:260px;width:auto;height:auto;margin:0 auto 10px;border:1px solid var(--line);background:white}
+.proof-nav{justify-content:center}.proof-nav output{font-size:14px}
+.intro{background:var(--black);border-bottom:4px solid var(--red);border-radius:2px}.intro small{color:#e8c3a7}
+@media(max-width:670px){.hero{grid-template-columns:1fr;gap:8px}.cover-copy{padding:3px 0 8px}.hero h1{font-size:clamp(47px,10vw,62px);margin:12px 0}.hero figure img{height:135px;min-height:0;flex:none}.serviceNav{margin-top:17px}.serviceNav button,.serviceNav a{flex:1;min-width:0;font-size:14px;padding:12px 5px;text-align:center}.grid{grid-template-columns:1fr}.fields{grid-template-columns:repeat(2,minmax(0,1fr))}.brand strong{font-size:21px}header nav{font-size:13px}.hero figcaption{font-size:12px}}
+@media print{body{background:white}header,body>footer,main>*:not(.grid),.grid>section,.ticket-tools,#wa,.notice,.attach,.ticket-note{display:none!important}main,.grid,.ticket{display:block;margin:0;padding:0;border:0;background:white}.ticket{padding:12mm}.ticket h2{font-size:24pt}.bubble{font-size:12pt;white-space:pre-line}}
+.hero figcaption a{color:var(--red)!important}
+@media(min-width:671px){.hero figure{position:relative;min-height:260px}.hero figure img{position:absolute;inset:8px 8px 36px;width:calc(100% - 16px);height:calc(100% - 44px);min-height:0}.hero figcaption{margin-top:auto}}
